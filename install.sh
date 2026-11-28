@@ -8,7 +8,7 @@
 ROOT_PATH=`dirname $0`
 PLUGIN_PATH="$ROOT_PATH/plugin"
 SNOW_LIB_PATH="$ROOT_PATH/../snow"
-DEPLOY_PATH="../miaou/plugins/snow"
+DEPLOY_PATH="$ROOT_PATH/../miaou/plugins/snow"
 
 # installing the plugin in the plugins directory of the miaou installation
 rm -rf $DEPLOY_PATH
